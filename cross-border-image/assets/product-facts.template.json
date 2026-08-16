@@ -1,0 +1,39 @@
+{
+  "identity": {
+    "product_name": "",
+    "brand": "",
+    "model": "",
+    "sku": ""
+  },
+  "visual_facts": {
+    "shape": "",
+    "colors": [],
+    "materials": [],
+    "logo": "",
+    "controls": [],
+    "ports": [],
+    "labels": [],
+    "components": [],
+    "packaging": ""
+  },
+  "commercial_facts": {
+    "confirmed_features": [],
+    "confirmed_specs": [],
+    "confirmed_selling_points": []
+  },
+  "evidence": [],
+  "uncertain_facts": [],
+  "forbidden_inventions": [
+    "unsupported specifications",
+    "unsupported certifications",
+    "unsupported performance claims",
+    "unconfirmed accessories",
+    "competitor branding"
+  ],
+  "output": {
+    "platform": "",
+    "locale": "",
+    "dimensions": [],
+    "required_images": 0
+  }
+}

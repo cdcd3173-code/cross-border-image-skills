@@ -1,0 +1,4 @@
+interface:
+  display_name: "跨境电商图片工作流"
+  short_description: "Fact-locked ecommerce image production"
+  default_prompt: "Use $cross-border-image to create a fact-locked ecommerce image production plan from my product materials."
